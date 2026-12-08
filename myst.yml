@@ -30,7 +30,7 @@ project:
     - file: content/w03_forbook.ipynb
     - file: content/w04_forbook.ipynb
     - file: content/w05_forbook.ipynb
-    # - file: content/w06_forbook.ipynb
+    - file: content/w06_forbook.ipynb
     # - file: content/w07_forbook.ipynb
     # - file: content/w08_forbook.ipynb
     # - file: content/w09_forbook.ipynb
